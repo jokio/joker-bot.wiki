@@ -2,7 +2,7 @@
 
 When you have multi-core CPU, you may need to scale nodejs processes for better performance
 
-You will need to run `nats-server` the same way as we did in Basic Setup. Next you should run the nodejs process by using command like this:
+You will need to run `nats-server` the same way as we did in [Basic Setup](https://github.com/jokio/joker-bot/wiki/Training-%7C-Basic-setup). Next you should run the nodejs process by using command like this:
 ```
 NAME=server1 node simulator/main.js
 ```
