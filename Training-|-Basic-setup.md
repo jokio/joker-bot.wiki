@@ -29,11 +29,15 @@ You should see the output:
 ```
 ✅ Joker Server simulater started:  http://localhost:7000
 ✅ Listening nats commands at:      nats://localhost:4222
+
+  Registered nats routes:
+  * server.reset
+  * server.action
 ```
 
 ## State & Actions
 You will find all bot actions at: 
-http://localhost:7000/game/all-actions
+* http://localhost:7000/game/all-actions
 
 And here is the state declaration you will receive: 
-https://gist.github.com/playerx/607bf9151858c699f5ac4fe751e510b8
+* https://gist.github.com/playerx/607bf9151858c699f5ac4fe751e510b8
