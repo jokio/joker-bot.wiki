@@ -46,9 +46,9 @@ BotPlayerPositions:
 4  -  last player in the list
 ```
 
-Message Examples:
-* `r1_ONLY9_SPEC_RANDX_1`
-* `r2_STANDARD_200_RANDX_3`
+Examples:
+* `nats req server.reset r1_ONLY9_SPEC_RANDX_1`
+* `nats req server.reset r2_STANDARD_200_RANDX_3`
 
 
 As a result you will receive object like this:
@@ -66,7 +66,7 @@ Check [GameStatePlayerPerspective](https://gist.github.com/playerx/607bf9151858c
 
 Message format:  `[RoomUniqueId]_[ActionId]`
 
-Here is the list of all possible actions:
+Here is the list of all (71) possible actions:
 ```ts
 [
    "0 - BID_0",
@@ -152,3 +152,7 @@ As a result you will receive the same type of object:
   isGameFinished: boolean
 }
 ```
+
+Examples:
+* `nats req server.action r1_17`
+* `nats req server.action r2_2`
