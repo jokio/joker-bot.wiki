@@ -1,4 +1,4 @@
-## Training - Advanced Setup
+## Setup
 
 When you have multi-core CPU, you may need to scale nodejs processes for better performance
 
